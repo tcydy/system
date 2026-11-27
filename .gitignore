@@ -1,3 +1,5 @@
 target/
 .vscode/
 .idea/
+vue-project/dist/
+node_modules/
